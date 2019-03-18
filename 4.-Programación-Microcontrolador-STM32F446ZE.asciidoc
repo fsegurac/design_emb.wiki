@@ -1,1 +1,14 @@
-Programación del STM
+Para programar el STM, se requiere instalar una serie de herramientas en la OMEGA, como se explica a continuación, y A ya fue encendida por primera vez y fue actualizada.
+
+#1. Instalación de OpenOCD sobre la OMEGA
+
+El primer paso consiste en clonar el siguiente repositorio: https://github.com/OnionIoT/source.git
+Una vez se cuenta con el repositorio clonado, se procede a ingresar a la carpeta source, en donde se deben ejecutar los siguientes comandos para la instalación:
+
+scripts/feeds update -a
+scripts/feeds install openocd
+gedit feeds/packages/utils/openocd/Makefile
+#"PKG_SOURCE_URL:=http://repo.or.cz/r/openocd.git"
+make menuconfig
+
+En menuconfig - utilities, se busca openocd y se selecciona
