@@ -11,4 +11,46 @@ gedit feeds/packages/utils/openocd/Makefile
 #"PKG_SOURCE_URL:=http://repo.or.cz/r/openocd.git"
 make menuconfig
 
-En menuconfig - utilities, se busca openocd y se selecciona
+En menuconfig - utilities, se busca openocd y se selecciona.
+
+#2. Instalación de librerías.
+
+Para la instalación del openocd, antes se requieren las siguientes librerías:
+
+hidapi_0.8.0-rc1-2_mipsel_24kc.ipk
+libftdi1_1.3-1_mipsel_24kc.ipk       
+libusb-1.0_1.0.21-1_mipsel_24kc.ipk  
+libusb-compat_0.1.4-2_mipsel_24kc.ipk
+
+estas librerías deben descargarse en el computador, y posteriormente se envían a la Omega por medio del comando SCP, como en el siguiente ejemplo:
+
+scp libusb-compat_0.1.4-2_mipsel_24kc.ipk root@192.168.3.1:/"dirección de destino"
+
+Ahora, nos conectamos a la Omega mediante ssh, y en la dirección de destino, se realiza la instalación de las librerías mediante el siguiente comando:
+
+opkg install "NombreDeLaLibreria.ipk"
+
+una vez instaladas las librerías necesarias, se procede a instalas el openocd mediante el siguiente comando:
+
+opkg install openocd_v0.9.0-1_mipsel_24kc.ipk
+
+#3. Archivos de configuración para el protocolo JTAG
+
+Acceder a la carpeta de interfaz del OpenOCD mediante el siguiente comando:
+
+cd /usr/share/openocd/scripts/interface
+
+Una vez ahí, se edita el archivo sysfsgpio-onion.cfg. En este archivo se indican que pines corresponden al protocolo JTAG de acuerdo al orden especificado en el archivo, así como la especificación de al menos un RST, de acuerdo a la conexión configurada en la Omega
+
+![JTAGpins.png](https://github.com/fsegurac/design_emb/blob/master/JTAGpins.png)
+
+![JTAGOmega.png](https://github.com/fsegurac/design_emb/blob/master/JTAGOmega.png)
+
+En el archivo onion.cfg, se debe especificar correctamente el nombre del microcontrolador de la siguiente forma:
+
+source [find target/stm32f446.cfg]
+
+Mediante scp, se envía el archivo *.elf a la Omega, el cual se requiere para ejecutar el script que se ha desarrollado, en nuestro caso, script_programa.sh. Si todo se realizó correctamente, al final se debe ver lo siguiente en consola, en caso de que el procedimiento se haya realizado correctamente:
+
+![JTAGcnfig1.png](https://github.com/fsegurac/design_emb/blob/master/JTAGcnfig1.png)
+![JTAGcnfig2.png](https://github.com/fsegurac/design_emb/blob/master/JTAGcnfig2.png)
