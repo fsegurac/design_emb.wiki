@@ -10,8 +10,7 @@ Diseño e implementación de nuestro sistema embebido.
 
 ![Board.png](https://github.com/fsegurac/design_emb/blob/master/Board.png)
 
-Un ejemplo del funcionamiento de la tarjeta:
-* https://youtu.be/IuajCVzx6Tk
+Un ejemplo del funcionamiento de la tarjeta: https://youtu.be/IuajCVzx6Tk
 
 * Fabio Segura (fsegurac@unal.edu.co)
 * Freddy Vanegas (fnvanegasp@unal.edu.co)
