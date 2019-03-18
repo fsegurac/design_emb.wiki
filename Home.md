@@ -8,7 +8,7 @@ Diseño e implementación de nuestro sistema embebido.
 ### [3. Programación Microcontrolador STM32F446ZE](https://github.com/fsegurac/design_emb/wiki/3.-Programaci%C3%B3n-Microcontrolador-STM32F446ZE)
 ### [4. Generación del bitstream de la FPGA](https://github.com/fsegurac/design_emb/wiki/4.-Generaci%C3%B3n-del-bitstream-de-la-FPGA)
 
-
+![Board.png](https://github.com/fsegurac/design_emb/blob/master/Board.png)
 
 * Fabio Segura (fsegurac@unal.edu.co)
 * Freddy Vanegas (fnvanegasp@unal.edu.co)
