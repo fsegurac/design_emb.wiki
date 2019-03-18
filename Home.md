@@ -12,4 +12,5 @@ Diseño e implementación de nuestro sistema embebido.
 
 * Fabio Segura (fsegurac@unal.edu.co)
 * Freddy Vanegas (fnvanegasp@unal.edu.co)
-  Universidad Nacional de Colombia
+
+  Universidad Nacional de Colombia 2018-3
