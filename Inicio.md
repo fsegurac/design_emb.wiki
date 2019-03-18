@@ -1,1 +1,0 @@
-Bienvenido a la wiki acerda del diseño e implementación de un sistema embebido.
