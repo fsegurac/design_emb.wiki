@@ -18,11 +18,11 @@ En menuconfig - utilities, se busca openocd y se selecciona.
 Para la instalación del openocd, antes se requieren las siguientes librerías:
 
 hidapi_0.8.0-rc1-2_mipsel_24kc.ipk
-libftdi1_1.3-1_mipsel_24kc.ipk       
-libusb-1.0_1.0.21-1_mipsel_24kc.ipk  
+libftdi1_1.3-1_mipsel_24kc.ipk
+libusb-1.0_1.0.21-1_mipsel_24kc.ipk
 libusb-compat_0.1.4-2_mipsel_24kc.ipk
 
-estas librerías deben descargarse en el computador, y posteriormente se envían a la Omega por medio del comando SCP, como en el siguiente ejemplo:
+Estas librerías deben descargarse en el computador, y posteriormente se envían a la Omega por medio del comando SCP, como en el siguiente ejemplo:
 
 scp libusb-compat_0.1.4-2_mipsel_24kc.ipk root@192.168.3.1:/"dirección de destino"
 
